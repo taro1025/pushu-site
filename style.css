@@ -1,0 +1,14 @@
+:root{--ink:#2A2B33;--paper:#FAF6EF;--card:#fff;--cool:#2F8F86;--hot:#D9472F;--sub:#6B6C75}
+@media (prefers-color-scheme:dark){:root{--ink:#F2EFE9;--paper:#17181C;--card:#23252B;--sub:#A9AAB1;--cool:#5CC3B7;--hot:#F0715B}}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system,"Hiragino Sans","Hiragino Kaku Gothic ProN",sans-serif;line-height:1.8;overflow-wrap:anywhere}
+header,main,footer{max-width:760px;margin:0 auto;padding:16px 20px}
+header{display:flex;justify-content:space-between;align-items:center}
+.brand{display:flex;gap:10px;align-items:center;font-weight:700;color:var(--ink);text-decoration:none}.brand img{border-radius:10px}
+a{color:var(--cool)}
+.hero{text-align:center;padding:24px 0}.hero img{border-radius:26px;max-width:100%;height:auto}.hero h1{margin:12px 0 0;font-size:34px}
+.sub{color:var(--sub);margin:0 0 16px;font-weight:600}
+section,main>h2{margin-top:24px}h2{font-size:1.2em;margin-top:2em}ul{padding-left:1.2em}li{margin:8px 0}.date{color:var(--sub);font-size:14px}
+dl dt{font-weight:700;margin-top:1.2em}dl dd{margin:4px 0 0}
+.note{background:var(--card);border-left:4px solid var(--hot);padding:12px 16px;border-radius:8px}
+footer{border-top:1px solid rgba(127,127,127,.25);font-size:14px;color:var(--sub)}footer nav{display:flex;flex-wrap:wrap;gap:16px}footer a{color:var(--sub)}
+.cta{font-weight:700;background:var(--cool);color:#fff;text-decoration:none;border-radius:999px;padding:12px 28px;display:inline-block}
